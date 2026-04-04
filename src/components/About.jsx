@@ -5,7 +5,7 @@ import { useInView } from 'react-intersection-observer'
 const stats = [
   { value: '6+', label: 'Years Experience' },
   { value: '90+', label: 'Lighthouse Score' },
-  { value: '5', label: 'Companies' },
+  { value: '6', label: 'Companies' },
   { value: '2', label: 'Major Projects' },
 ]
 
@@ -31,8 +31,8 @@ export default function About() {
             transition={{ duration: 0.7, delay: 0.2 }}
           >
             <p style={{ color: '#8b8a9b', lineHeight: 1.9, fontSize: '1.05rem', marginBottom: '1.5rem' }}>
-              I'm a Senior Frontend Developer with 6+ years of experience building scalable, high-performance
-              web applications. I specialize in React, Next.js, Vue 3, and TypeScript — with a strong eye
+              I'm a Senior Software Engineer with 6+ years of experience building scalable, high-performance
+              web applications. I specialize in React, Next.js, Vue 3, Golang, Python and TypeScript — with a strong eye
               for clean architecture and reusable design systems.
             </p>
             <p style={{ color: '#8b8a9b', lineHeight: 1.9, fontSize: '1.05rem', marginBottom: '2rem' }}>
@@ -48,7 +48,7 @@ export default function About() {
               fontSize: '0.9rem',
               color: '#a78bfa',
             }}>
-              Open to relocation within New Zealand · Visa sponsorship required
+              Open to relocation.
             </div>
           </motion.div>
 

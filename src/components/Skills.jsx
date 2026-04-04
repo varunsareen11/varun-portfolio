@@ -6,7 +6,12 @@ const skillGroups = [
   {
     category: 'Frontend',
     icon: '⚡',
-    skills: ['React', 'Next.js', 'Vue 2/3', 'Nuxt', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3', 'SCSS'],
+    skills: ['React', 'Next.js', 'Vue 2/3', 'Nuxt', 'Angular', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3', 'SCSS'],
+  },
+  {
+    category: 'Backend',
+    icon: '⚡',
+    skills: ['Golang', 'Node.js', 'Python', 'Postgres', 'MongoDB', 'MySQL', 'Firebase', 'Supabase'],
   },
   {
     category: 'State Management',

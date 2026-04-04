@@ -10,7 +10,7 @@ const experiences = [
     period: 'Sept 2025 – Present',
     current: true,
     points: [
-      'Led frontend architecture for a Next.js application, improving maintainability through modular design and shared UI patterns.',
+      'Led frontend architecture for a Next.js, Nuxt.js application, improving maintainability through modular design and shared UI patterns.',
       'Built reusable component libraries adopted across multiple teams, reducing development time and UI inconsistencies.',
       'Collaborated closely with product managers and designers to plan features and improve overall user experience.',
     ],
@@ -21,7 +21,7 @@ const experiences = [
     location: 'Noida, India',
     period: 'Dec 2024 – Sept 2025',
     points: [
-      'Migrated a large-scale production application from Vue 2 to Vue 3 using Vite, Pinia, and Vuetify 3.',
+      'Migrated a large-scale production application from Vue 2 to Vue 3 using Vite, Pinia, and Vuetify 3 also worked on backend new features integration using Golang.',
       'Improved application performance to 90+ Lighthouse scores through composables, caching strategies, and API optimizations.',
       'Enhanced data visualization and UX for accounting and reporting workflows.',
     ],
@@ -32,7 +32,7 @@ const experiences = [
     location: 'Noida, India',
     period: 'Apr 2023 – Nov 2024',
     points: [
-      'Developed enterprise-grade web applications using React, Next.js, GraphQL, Zustand, and TypeScript.',
+      'Developed enterprise-grade web applications using React, Next.js, GraphQL, Zustand, Python and TypeScript.',
       'Designed reusable, modular UI components improving consistency across products.',
       'Mentored junior developers and conducted code reviews to maintain code quality standards.',
     ],
@@ -43,17 +43,27 @@ const experiences = [
     location: 'Mohali, India',
     period: 'Dec 2021 – Apr 2023',
     points: [
-      'Built and optimized web applications using React, Redux, and REST APIs.',
+      'Built and optimized web applications using React, Redux, Vue, Nuxt, Wordpress, Shopify, Webflow and REST APIs.',
       'Created internal component libraries to accelerate feature development.',
+    ],
+  },
+  {
+    role: 'Frontend Developer',
+    company: 'Web Perfection',
+    location: 'Mohali, India',
+    period: 'June 2019 – Dec 2021',
+    points: [
+      'Developed responsive, pixel-perfect UIs using HTML, CSS, JavaScript, React, Wordpress, Shopify, and SCSS.',
+      'Translated Figma and design mockups into production-ready interfaces.',
     ],
   },
   {
     role: 'Frontend Developer',
     company: 'Mansa Infotech Pvt. Ltd.',
     location: 'Mohali, India',
-    period: 'Dec 2019 – Dec 2021',
+    period: 'Dec 2019 – June 2021',
     points: [
-      'Developed responsive, pixel-perfect UIs using HTML, CSS, JavaScript, React, and SCSS.',
+      'Developed responsive, pixel-perfect UIs using HTML, CSS, JavaScript, React, Angular, Wordpress, Shopify, Nodejs and SCSS.',
       'Translated Figma and design mockups into production-ready interfaces.',
     ],
   },

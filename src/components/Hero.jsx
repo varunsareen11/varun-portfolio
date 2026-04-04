@@ -104,7 +104,7 @@ export default function Hero() {
           >
             <div style={{ width: 40, height: 2, background: 'linear-gradient(90deg, #7c3aed, #06b6d4)' }} />
             <span style={{ fontSize: 'clamp(1rem, 2.5vw, 1.4rem)', color: '#8b8a9b', fontWeight: 500 }}>
-              Senior Frontend Developer
+              Senior Software Engineer
             </span>
           </motion.div>
 
@@ -120,7 +120,7 @@ export default function Hero() {
               marginBottom: '2.5rem',
             }}
           >
-            6+ years crafting scalable, high-performance web apps with React, Next.js, Vue 3 & TypeScript.
+            6+ years crafting scalable, high-performance web apps with React, Next.js, Vue 3, Golang, Python & TypeScript.
             Passionate about clean architecture, design systems, and 90+ Lighthouse scores.
           </motion.p>
 

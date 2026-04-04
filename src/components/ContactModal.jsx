@@ -1,6 +1,7 @@
 import React from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { FiX, FiMail, FiPhone, FiGithub, FiLinkedin, FiDownload } from 'react-icons/fi'
+import Pdf from '../assets/Varun_React_dev_EU-2.pdf'
 
 const contacts = [
   { icon: <FiMail size={18} />, label: 'Email', value: 'varunsareen450@gmail.com', href: 'mailto:varunsareen450@gmail.com' },
@@ -137,7 +138,7 @@ export default function ContactModal({ open, onClose }) {
 
             {/* Download Resume button */}
             <motion.a
-              href="/Varun_Sareen_Resume.pdf"
+              href={Pdf}
               download
               whileHover={{ scale: 1.02, boxShadow: '0 0 25px rgba(124,58,237,0.35)' }}
               whileTap={{ scale: 0.97 }}
